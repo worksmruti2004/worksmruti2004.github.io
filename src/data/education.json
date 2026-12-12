@@ -1,0 +1,33 @@
+[
+  {
+    "id": "silicon-university",
+    "institution": "Silicon University",
+    "qualification": "B.Tech in Electronics and Communication Engineering",
+    "start": "2022",
+    "end": "2026",
+    "status": "Currently in 8th semester (per résumé)",
+    "location": "Bhubaneswar, Odisha",
+    "gradeLabel": "CGPA",
+    "gradeValue": "8.71"
+  },
+  {
+    "id": "st-xaviers",
+    "institution": "St. Xavier’s Higher Secondary School",
+    "qualification": "Higher Secondary Education",
+    "start": "2020",
+    "end": "2022",
+    "location": "Odisha, India",
+    "gradeLabel": "Percentage",
+    "gradeValue": "88.04%"
+  },
+  {
+    "id": "brahmani-public",
+    "institution": "Brahmani Public School",
+    "qualification": "Secondary Education",
+    "start": "2008",
+    "end": "2020",
+    "location": "Odisha, India",
+    "gradeLabel": "Percentage",
+    "gradeValue": "88.02%"
+  }
+]

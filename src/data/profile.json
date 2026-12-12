@@ -1,0 +1,50 @@
+{
+  "name": "Smruti Ranjan Rout",
+  "headline": "Robotics & Embedded Engineer | IoT Developer | Drone Technology | Automotive Electronics Enthusiast",
+  "heroHeadline": "Building Intelligent Systems Through Engineering and Innovation.",
+  "heroText": "I design and develop embedded systems, robotics, IoT solutions and intelligent hardware prototypes that transform engineering concepts into practical real-world applications.",
+  "roles": [
+    "Robotics & Embedded Engineer",
+    "IoT Developer",
+    "Drone Technology",
+    "Automotive Electronics Enthusiast"
+  ],
+  "photo": null,
+  "photoAlt": "Portrait of Smruti Ranjan Rout",
+  "about": {
+    "paragraphs": [
+      "I am an Electronics and Communication Engineering student at Silicon University, Bhubaneswar, with hands-on experience in embedded systems, IoT integration and microcontroller-based projects.",
+      "I work with Arduino and ESP32 on circuit design, sensor integration and real-time system development, and I enjoy applying electronics knowledge to practical engineering problems. I currently work as a Robotics & Embedded Engineer at JIGYASU / Dasco Education Pvt. Ltd."
+    ],
+    "focusAreas": [
+      { "title": "Embedded system development", "text": "Microcontroller programming in C, Embedded C and the Arduino framework on Arduino and ESP32 boards.", "icon": "Cpu" },
+      { "title": "Robotics and automation", "text": "Line-following robots with PID control and a 6 DOF robotic arm with a custom servo control interface.", "icon": "Bot" },
+      { "title": "IoT integration", "text": "Real-time monitoring with sensors and IoT platforms such as Blynk.", "icon": "Wifi" },
+      { "title": "Hardware–software integration", "text": "Connecting sensors, actuators and firmware into working prototypes, and troubleshooting circuits.", "icon": "CircuitBoard" },
+      { "title": "Prototyping and testing", "text": "Building and testing functional prototypes for educational and industrial applications.", "icon": "Wrench" },
+      { "title": "Mentoring", "text": "Guiding school students through microcontroller, sensor and automation projects.", "icon": "GraduationCap" }
+    ],
+    "interests": [
+      "Embedded systems and IoT",
+      "Robotics and automation",
+      "Drone and UAV technology",
+      "Automotive electronics",
+      "CAD modelling and 3D printing"
+    ],
+    "careerObjectives": [
+      "Build reliable embedded and robotics solutions and apply electronics knowledge to practical engineering problems."
+    ],
+    "currentWork": [
+      "Designing, developing and testing robotics and embedded systems at JIGYASU / Dasco Education Pvt. Ltd. (since April 2026)."
+    ]
+  },
+  "contact": {
+    "email": "work.smrutiranjan2004@gmail.com",
+    "phone": null,
+    "location": "Odisha, India"
+  },
+  "social": {
+    "github": "https://github.com/worksmruti2004",
+    "linkedin": "https://www.linkedin.com/in/smrutiranjan_2004"
+  }
+}

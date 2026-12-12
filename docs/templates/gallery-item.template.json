@@ -1,0 +1,4 @@
+[
+  { "id": "drone-test-1", "type": "image", "category": "drone", "src": "images/gallery/drone-test-1.jpg", "thumb": "images/gallery/drone-test-1-thumb.jpg", "alt": "Drone on the test bench", "caption": "Motor test" },
+  { "id": "demo-video", "type": "video", "category": "robotics", "videoType": "mp4", "src": "videos/line-follower.mp4", "thumb": "images/gallery/line-follower-poster.jpg", "caption": "Line follower run" }
+]

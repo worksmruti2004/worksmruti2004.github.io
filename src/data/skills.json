@@ -1,0 +1,10 @@
+[
+  { "id": "programming", "name": "Programming", "icon": "Code2", "skills": [{ "name": "C" }, { "name": "Embedded C" }, { "name": "Arduino Programming" }] },
+  { "id": "platforms", "name": "Embedded Platforms", "icon": "Cpu", "skills": [{ "name": "Arduino" }, { "name": "ESP32" }] },
+  { "id": "protocols", "name": "Communication Protocols", "icon": "Cable", "skills": [{ "name": "UART" }, { "name": "SPI" }, { "name": "I2C" }, { "name": "CAN", "note": "Basic knowledge" }] },
+  { "id": "tools", "name": "Engineering Tools", "icon": "Wrench", "skills": [{ "name": "MATLAB" }, { "name": "GitHub" }] },
+  { "id": "iot", "name": "Internet of Things", "icon": "Wifi", "skills": [{ "name": "Blynk" }, { "name": "IoT Integration" }, { "name": "Real-Time Monitoring" }] },
+  { "id": "electronics", "name": "Electronics", "icon": "CircuitBoard", "skills": [{ "name": "Circuit Design" }, { "name": "Sensor Interfacing" }, { "name": "Motor Drivers" }, { "name": "PCB Basics" }] },
+  { "id": "robotics", "name": "Robotics", "icon": "Bot", "skills": [{ "name": "Servo Control" }, { "name": "Robotic Arm Control" }] },
+  { "id": "drone", "name": "Drone Technology", "icon": "Plane", "skills": [{ "name": "UAV Basics" }, { "name": "Flight Controllers" }, { "name": "ESCs" }, { "name": "Brushless Motors" }, { "name": "Calibration" }] }
+]

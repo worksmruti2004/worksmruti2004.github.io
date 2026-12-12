@@ -1,0 +1,63 @@
+{
+  "site": {
+    "title": "Smruti Ranjan Rout — Robotics & Embedded Engineer",
+    "url": "https://worksmruti2004.github.io",
+    "description": "Portfolio of Smruti Ranjan Rout, a robotics and embedded engineer working on IoT, drone technology and automotive electronics. Projects built with ESP32 and Arduino.",
+    "language": "en",
+    "ogImage": "images/og-image.png",
+    "keywords": ["Smruti Ranjan Rout", "robotics engineer", "embedded systems", "IoT", "ESP32", "Arduino", "drone technology", "automotive electronics"]
+  },
+  "github": { "username": "worksmruti2004", "repository": "worksmruti2004.github.io" },
+  "theme": { "default": "dark" },
+  "sections": {
+    "about": true, "experience": true, "projects": true, "skills": true, "education": true,
+    "achievements": true, "certifications": false, "gallery": true, "resume": false, "contact": true
+  },
+  "resume": {
+    "enabled": false,
+    "path": "",
+    "fileName": "Smruti-Ranjan-Rout-Resume.pdf",
+    "showPreview": false,
+    "isPlaceholder": true
+  },
+  "contact": {
+    "showEmail": true,
+    "showPhone": false,
+    "showLocation": true,
+    "form": { "mode": "mailto", "externalAction": null }
+  },
+  "projectCategories": [
+    { "id": "embedded", "label": "Embedded Systems" },
+    { "id": "robotics", "label": "Robotics" },
+    { "id": "iot", "label": "IoT" },
+    { "id": "drone", "label": "Drone Technology" },
+    { "id": "automation", "label": "Automation" },
+    { "id": "electronics", "label": "Electronics" },
+    { "id": "cad-3d", "label": "CAD and 3D Printing" },
+    { "id": "research", "label": "Research and Development" },
+    { "id": "software", "label": "Software Development" }
+  ],
+  "projectStatuses": {
+    "completed": "Completed",
+    "in-progress": "In Progress",
+    "prototype": "Prototype",
+    "research": "Research",
+    "planned": "Planned"
+  },
+  "gallery": {
+    "categories": [
+      { "id": "drone", "label": "Drone development" },
+      { "id": "robotics", "label": "Robotics" },
+      { "id": "electronics", "label": "Electronics" },
+      { "id": "prototypes", "label": "Prototypes" },
+      { "id": "workshops", "label": "Workshops & training" },
+      { "id": "competitions", "label": "Competitions" },
+      { "id": "cad-3d", "label": "CAD & 3D printing" }
+    ]
+  },
+  "certificateCategories": [
+    { "id": "training", "label": "Training & internships" },
+    { "id": "competition", "label": "Competitions" },
+    { "id": "course", "label": "Courses" }
+  ]
+}

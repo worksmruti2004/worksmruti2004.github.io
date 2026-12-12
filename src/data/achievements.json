@@ -1,0 +1,31 @@
+[
+  {
+    "id": "line-follower-adastra",
+    "title": "1st Place — Line Follower Robotics Competition",
+    "organization": "Adastra Technology Management Fest, Einstein Academy of Technology",
+    "icon": "Trophy",
+    "description": "Awarded first place in the Line Follower Robotics Competition."
+  },
+  {
+    "id": "skill-lab-silicon",
+    "title": "2nd Place — Skill Lab Competition",
+    "organization": "Department of ECE, Silicon University",
+    "icon": "Medal",
+    "description": "Awarded second place in the Skill Lab Competition organised by the Department of ECE."
+  },
+  {
+    "id": "smart-city-mentorship",
+    "title": "Mentored a 1st-place Smart City project",
+    "organization": "School Science Exhibition",
+    "icon": "Lightbulb",
+    "description": "A Smart City project developed by a Class 6 student under my mentorship won 1st place in the School Science Exhibition.",
+    "linkedin": null
+  },
+  {
+    "id": "sipc-representative",
+    "title": "Nominated Representative, Silicon Innovation and Promotion Cell (SIPC)",
+    "organization": "Silicon Student Council, Silicon University",
+    "icon": "Users",
+    "description": "Serving in the Silicon Student Council to support innovation initiatives and student engagement."
+  }
+]

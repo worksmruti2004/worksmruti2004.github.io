@@ -1,0 +1,1 @@
+{ "id": "cert-example", "name": "Course name", "issuer": "Issuing organisation", "issueDate": "June 2026", "credentialId": "ABC-123", "category": "course", "image": "images/certificates/cert-example.jpg", "pdf": "documents/certificates/cert-example.pdf", "verificationUrl": "https://example.com/verify/ABC-123", "placeholder": false }

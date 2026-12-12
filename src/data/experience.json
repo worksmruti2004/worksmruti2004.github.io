@@ -1,0 +1,77 @@
+[
+  {
+    "id": "jigyasu-dasco",
+    "organization": "JIGYASU / Dasco Education Pvt. Ltd.",
+    "role": "Robotics & Embedded Engineer",
+    "start": "Apr 2026",
+    "end": null,
+    "current": true,
+    "location": "Bhubaneswar, Odisha",
+    "summary": "Robotics and embedded systems for educational and industrial applications.",
+    "responsibilities": [
+      "Design, develop, and test robotics and embedded systems for educational and industrial applications.",
+      "Develop hands-on robotics projects involving microcontrollers, sensors, actuators, and IoT technologies.",
+      "Integrate hardware and software to build functional prototypes, troubleshoot circuits, and optimize system performance.",
+      "Contribute to the development of robotics kits, STEM learning solutions, and project-based technical training.",
+      "Support prototyping, system testing, and implementation of embedded solutions for real-world applications."
+    ],
+    "technologies": ["Microcontrollers", "Sensors", "Actuators", "IoT"],
+    "achievements": [],
+    "photos": []
+  },
+  {
+    "id": "inofinity-rnd",
+    "organization": "Inofinity Research & Development",
+    "role": "IoT & Embedded Systems Trainee",
+    "type": "3-month industrial training",
+    "start": "May 2025",
+    "end": "July 2025",
+    "location": "Bhubaneswar, Odisha",
+    "summary": "Industrial training in IoT and embedded system development.",
+    "responsibilities": [
+      "Completed a 3-month industrial training focused on IoT and embedded system development."
+    ],
+    "technologies": ["Arduino Nano", "Sensors", "Embedded electronic modules"],
+    "achievements": [],
+    "certificate": { "label": "Training certificate", "file": null, "url": null },
+    "photos": []
+  },
+  {
+    "id": "future-loyola-mentor",
+    "organization": "Future Bhubaneswar School & Loyola School",
+    "role": "Innovators Internship Program Mentor",
+    "start": "June 2025",
+    "end": "June 2025",
+    "location": "Bhubaneswar, Odisha",
+    "summary": "Mentored school students on microcontrollers, sensors and automation.",
+    "responsibilities": [
+      "Mentored 20+ students on microcontrollers, sensors, and automation concepts.",
+      "Guided projects including Home Automation Systems and a Smart City model."
+    ],
+    "technologies": ["Microcontrollers", "Sensors", "Automation"],
+    "achievements": [
+      "A student project developed under mentorship won 1st place at the School Science Exhibition."
+    ],
+    "certificate": { "label": "Mentor certificate", "file": null, "url": null },
+    "photos": [],
+    "linkedin": null
+  },
+  {
+    "id": "robogenesis",
+    "organization": "Robogenesis",
+    "role": "Embedded Systems Intern",
+    "start": "August 2023",
+    "end": "August 2023",
+    "location": "Bhubaneswar, Odisha",
+    "summary": "Internship in microcontroller programming and hardware–software integration.",
+    "responsibilities": [
+      "Worked with microcontrollers, sensors, and LED display controllers.",
+      "Developed embedded programs using Arduino IDE and C.",
+      "Focused on hardware–software integration and real-time system optimization."
+    ],
+    "technologies": ["Arduino IDE", "C", "Microcontrollers", "Sensors", "LED display controllers"],
+    "achievements": [],
+    "certificate": { "label": "Internship certificate", "file": null, "url": null },
+    "photos": []
+  }
+]
